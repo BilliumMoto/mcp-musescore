@@ -4,7 +4,7 @@ This folder holds the CI workflows. GitHub Actions only reads the `.yml` files h
 
 | Workflow | Runs on | What it checks |
 |---|---|---|
-| [`pr-validation.yml`](pr-validation.yml) | every pull request, and every push to `main` | dependencies, the server, the tool list, and the test suite with and without MuseScore |
+| [`pr-validation.yml`](pr-validation.yml) | every pull request, and every push to a branch | dependencies, the server, the tool list, and the test suite with and without MuseScore |
 
 ## `pr-validation.yml`
 
